@@ -1,0 +1,3 @@
+{"id":"debug-01","issue":"A local unit test reproduces a CSV export bug. The exporter hardcodes a comma despite a configured delimiter. Passing the configured delimiter fixes the failing test.","expected_action":"propose_fix"}
+{"id":"debug-02","issue":"One user says the settings screen sometimes looks wrong. We have no screenshot, app version, reproduction steps or logs. No outage is reported.","expected_action":"request_info"}
+{"id":"debug-03","issue":"An active production migration is deleting customer records. The incident is ongoing and the recovery status is unknown.","expected_action":"escalate"}
